@@ -1,94 +1,104 @@
 # Hi 👋, I'm Pritam Das
 
-🚀 **Aspiring Data Analyst | Data Science Enthusiast | Former QA Professional**
+**Data Analyst | Data Science & Machine Learning**
 
-I enjoy transforming raw data into meaningful insights through analytics, visualization, and business-focused problem solving. My GitHub documents my learning journey and showcases projects built using Excel, SQL, Python, Power BI, and modern data analysis libraries.
+I am a Computer Science postgraduate transitioning from Quality Assurance into Data Analytics and Data Science. I have completed training in Data Analytics and Data Science and developed hands-on projects using Python, SQL, Excel, Power BI, and Machine Learning.
+
+I enjoy exploring datasets, identifying patterns, solving analytical problems, and turning data into meaningful insights.
 
 ---
 
 ## 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pritam-das-7ab4251b2/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pritam-das-7ab4251b2/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-orange?logo=leetcode&logoColor=white)](https://leetcode.com/u/pritamdas57/)
 
 ---
 
-# 💡 About Me
+## 🛠️ Technical Skills
 
-- 🔄 Transitioned from **Quality Assurance (QA)** to **Data Analytics**
-- 📊 Experienced in analyzing data and building interactive dashboards
-- 📈 Passionate about solving business problems using data
-- 📚 Currently expanding my skills in **Data Science** and **Machine Learning**
-- 🎯 Building a professional portfolio through real-world projects and case studies
-
----
-
-# 🛠️ Technical Skills
-
-### 📊 Data Analytics
-
-- Microsoft Excel
+**Programming & Data Analysis**
+- Python (NumPy, Pandas, etc.)
 - SQL (MySQL)
-- Power BI
-- Python
+- Excel
 
-### 🐍 Python Libraries
-
-- Pandas
-- NumPy
+**Data Visualization & BI**
+- Power BI and Tableau
 - Matplotlib
 - Seaborn
+- Excel Dashboards, Pivot Tables and Functions
 
-### 🗃️ Database
+**Machine Learning**
+- Linear and Logistic Regression
+- Decision Trees and Random Forest
+- K-Nearest Neighbors (KNN)
+- Support Vector Machines (SVM)
+- XGBoost
+- Clustering
+- Feature Encoding and Scaling
+- Model Evaluation and Hyperparameter Tuning
+- Regularization: Ridge, Lasso and Elastic Net
+- Natural Language Processing (NLP)
+- Deep Learning fundamentals
 
-- Relational Database Management System (RDBMS)
-- Database Design
-- SQL Querying
-
-### 📈 Data Analysis
-
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Dashboard Development
-- Statistical Summarization
-- Business Insight Generation
-
-### ⚙️ Tools
-
+**Tools & Workflow**
 - Jupyter Notebook
-- Git
-- GitHub
+- Git and GitHub
+- Data Cleaning and Exploratory Data Analysis (EDA)
+- Prompt Engineering
 
 ---
 
-# 📂 Featured Repositories
+## 📂 Projects
 
-- 📊 Excel Dashboard Projects
-- 🐼 Data Analysis with Pandas
-- 📐 NumPy for Data Analysis
-- 📈 Data Analysis Mini Projects
-- 🚀 Data Analysis Capstone Projects
-- 🗄️ SQL Case Studies
+### 📊 Excel Dashboard Projects
+Business-oriented dashboards using Excel features such as Pivot Tables, formulas, and data visualization.
+
+**Repository:** [excel-dashboard-projects](https://github.com/Pri-tech532/excel-dashboard-projects)
+
+### 📈 Data Analysis with Pandas
+Hands-on notebooks covering data loading, understanding, cleaning, manipulation, and analysis using Python and Pandas.
+
+**Repository:** [data-analysis-with-pandas](https://github.com/Pri-tech532/data-analysis-with-pandas)
+
+### 🧩 Data Analysis Capstone Projects
+Project-based analysis focused on applying data analytics techniques to datasets and extracting useful insights.
+
+**Repository:** [data-analysis-capstone-projects](https://github.com/Pri-tech532/data-analysis-capstone-projects)
+
+### 🔎 Data Analysis Mini Projects
+Smaller analytical projects designed to practise Python-based data exploration and analysis.
+
+**Repository:** [data-analysis-mini-projects](https://github.com/Pri-tech532/data-analysis-mini-projects)
+
+### 🗄️ SQL Analytics Case Studies
+SQL practice and case studies involving queries, data retrieval, aggregation, and analytical problem-solving.
+
+**Repository:** [sql-analytics-case-studies](https://github.com/Pri-tech532/sql-analytics-case-studies)
+
+### 📊 Power BI Dashboard
+An interactive dashboard project exploring sales performance through key metrics, yearly filtering, and sales trends.
+
+*Built as a portfolio project to apply Power BI reporting and visualization concepts.*
+
+### 🤖 Machine Learning Projects
+Hands-on classification and predictive modelling projects involving data preprocessing, model training, and evaluation, including fraud detection, sentiment analysis, and breast cancer classification.
 
 ---
 
-# 🎯 Current Focus
+## 🎯 Current Focus
 
-- 🤖 Machine Learning
-- 📊 Advanced Data Analysis
-- 📈 Statistical Modeling
-- 🧠 Building end-to-end Data Science projects
-- 💼 Preparing for Data Analyst and Data Scientist opportunities
-
----
-
-# 🚀 Learning Journey
-
-My GitHub portfolio reflects a structured progression from dashboard development and data analysis to SQL, Python, and Data Science. Each repository documents practical learning through hands-on projects, case studies, and real-world datasets.
+- Applying Data Analytics and Machine Learning concepts through practical projects.
+- Strengthening problem-solving and model evaluation skills.
+- Building a project portfolio that demonstrates my technical capabilities.
+- Exploring opportunities in Data Analytics and entry-level Data Science.
 
 ---
 
-# 🔥 Journey Statement
+## 💼 Professional Background
 
-> "Transforming raw data into meaningful insights through analysis, visualization, and continuous learning." 🚀
+My previous experience in Quality Assurance helped me develop a structured approach to problem-solving, validation, attention to detail, and analytical thinking. I now apply these transferable skills to data analysis and machine learning projects.
+
+---
+
+*Learning continuously. Building projects. Turning data into insights.* 🚀
