@@ -1,10 +1,12 @@
 # Hi 👋, I'm Pritam Das
 
-**Data Analyst | Data Science & Machine Learning**
+**QA Engineer | Manual Testing | Software Quality Assurance**
 
-I am a Computer Science postgraduate transitioning from Quality Assurance into Data Analytics and Data Science. I have completed training in Data Analytics and Data Science and developed hands-on projects using Python, SQL, Excel, Power BI, and Machine Learning.
+I am a QA Engineer with 18 months of professional experience in software testing and quality assurance. My experience includes manual testing, functional testing, regression testing, security testing, and working with ERP applications.
 
-I enjoy exploring datasets, identifying patterns, solving analytical problems, and turning data into meaningful insights.
+Alongside my QA experience, I have completed training in Data Analytics and Data Science, developing practical knowledge of Python, SQL, data visualization, business intelligence, and machine learning through hands-on projects.
+
+I enjoy exploring new technologies, solving problems, and continuously improving my technical skills.
 
 ---
 
@@ -12,93 +14,160 @@ I enjoy exploring datasets, identifying patterns, solving analytical problems, a
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pritam-das-7ab4251b2/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-orange?logo=leetcode&logoColor=white)](https://leetcode.com/u/pritamdas57/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github&logoColor=white)](https://github.com/Pri-tech532)
+
+---
+
+## 💼 Professional Experience
+
+**QA Engineer | Code Brigade Network**
+
+- Worked on SchoolPad ERP application testing.
+- Performed manual testing of Fees and Transport modules.
+- Conducted security testing across application modules.
+- Validated role-based access for teacher and administrator accounts.
+- Participated in stakeholder meetings and maintained testing documentation.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming & Data Analysis**
-- Python (NumPy, Pandas, etc.)
-- SQL (MySQL)
-- Excel
+### Software Testing & Quality Assurance
+- Manual Testing
+- Functional Testing
+- Regression Testing
+- Smoke Testing and Sanity Testing
+- Security Testing
+- Test Case Design and Execution
+- Bug Reporting and Defect Tracking
+- SDLC and STLC
+- Agile Methodology
 
-**Data Visualization & BI**
-- Power BI and Tableau
+### Automation & API Testing
+- Selenium WebDriver with Java
+- Java Fundamentals
+- TestNG
+- Postman
+- API Testing Concepts
+
+### Database & Querying
+- SQL
+- MySQL
+- Database Validation
+
+### Data Analytics & Data Science Tools
+- Python
+- Microsoft Excel
+- Power BI
+- Tableau
+- NumPy
+- Pandas
 - Matplotlib
 - Seaborn
-- Excel Dashboards, Pivot Tables and Functions
+- Jupyter Notebook
 
-**Machine Learning**
-- Linear and Logistic Regression
+---
+
+## 📚 Data Analytics & Data Science Learning
+
+Through my Data Analytics and Data Science training, I have covered the following topics:
+
+### Data Analytics
+- Data Collection and Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Manipulation using Pandas and NumPy
+- Data Visualization using Matplotlib and Seaborn
+- Statistical Analysis and Data Interpretation
+- SQL Queries and Database Operations
+- Excel Analysis and Dashboard Development
+- Power BI Reports and Interactive Dashboards
+
+### Machine Learning
+- Supervised and Unsupervised Learning
+- Linear Regression and Logistic Regression
 - Decision Trees and Random Forest
 - K-Nearest Neighbors (KNN)
 - Support Vector Machines (SVM)
 - XGBoost
-- Clustering
-- Feature Encoding and Scaling
-- Model Evaluation and Hyperparameter Tuning
+- Clustering Algorithms
+- Feature Encoding and Feature Scaling
+- Model Evaluation and Performance Metrics
+- Hyperparameter Tuning
 - Regularization: Ridge, Lasso and Elastic Net
-- Natural Language Processing (NLP)
-- Deep Learning fundamentals
+- Handling Imbalanced Datasets using SMOTE
 
-**Tools & Workflow**
-- Jupyter Notebook
-- Git and GitHub
-- Data Cleaning and Exploratory Data Analysis (EDA)
-- Prompt Engineering
+### Natural Language Processing & Deep Learning
+- Natural Language Processing (NLP)
+- Text Preprocessing and Feature Extraction
+- Bag of Words and TF-IDF
+- Sentiment Analysis
+- Deep Learning Fundamentals
+- Neural Networks
+- LSTM and Transformer Concepts
 
 ---
 
-## 📂 Projects
+## 📂 Projects & Portfolio
 
 ### 📊 Excel Dashboard Projects
-Business-oriented dashboards using Excel features such as Pivot Tables, formulas, and data visualization.
+Business dashboards developed using Excel formulas, Pivot Tables, and data visualization.
 
-**Repository:** [excel-dashboard-projects](https://github.com/Pri-tech532/excel-dashboard-projects)
+🔗 [View Excel Dashboard Projects](https://github.com/Pri-tech532/excel-dashboard-projects)
 
-### 📈 Data Analysis with Pandas
-Hands-on notebooks covering data loading, understanding, cleaning, manipulation, and analysis using Python and Pandas.
+### 🐍 Data Analysis with Pandas
+Hands-on Python notebooks covering data loading, exploration, cleaning, manipulation, and analysis using Pandas.
 
-**Repository:** [data-analysis-with-pandas](https://github.com/Pri-tech532/data-analysis-with-pandas)
+🔗 [View Data Analysis with Pandas](https://github.com/Pri-tech532/data-analysis-with-pandas)
 
-### 🧩 Data Analysis Capstone Projects
-Project-based analysis focused on applying data analytics techniques to datasets and extracting useful insights.
+### 📈 Data Analysis Capstone Projects
+Project-based data analysis involving practical datasets, exploratory analysis, and insight generation.
 
-**Repository:** [data-analysis-capstone-projects](https://github.com/Pri-tech532/data-analysis-capstone-projects)
+🔗 [View Data Analysis Capstone Projects](https://github.com/Pri-tech532/data-analysis-capstone-projects)
 
-### 🔎 Data Analysis Mini Projects
-Smaller analytical projects designed to practise Python-based data exploration and analysis.
+### 🔍 Data Analysis Mini Projects
+Smaller projects focused on practising Python-based data exploration, analysis, and visualization.
 
-**Repository:** [data-analysis-mini-projects](https://github.com/Pri-tech532/data-analysis-mini-projects)
+🔗 [View Data Analysis Mini Projects](https://github.com/Pri-tech532/data-analysis-mini-projects)
 
 ### 🗄️ SQL Analytics Case Studies
-SQL practice and case studies involving queries, data retrieval, aggregation, and analytical problem-solving.
+SQL projects covering database fundamentals, data retrieval, aggregation, and analytical problem-solving.
 
-**Repository:** [sql-analytics-case-studies](https://github.com/Pri-tech532/sql-analytics-case-studies)
+🔗 [View SQL Analytics Case Studies](https://github.com/Pri-tech532/sql-analytics-case-studies)
 
-### 📊 Power BI Dashboard
-An interactive dashboard project exploring sales performance through key metrics, yearly filtering, and sales trends.
+### 📊 Power BI Dashboard Projects
+Interactive dashboards focused on business reporting, sales performance, customer analytics, and data visualization.
 
-*Built as a portfolio project to apply Power BI reporting and visualization concepts.*
+🔗 [View Power BI Dashboard Projects](https://github.com/Pri-tech532/power-bi-dashboard-projects)
 
-### 🤖 Machine Learning Projects
-Hands-on classification and predictive modelling projects involving data preprocessing, model training, and evaluation, including fraud detection, sentiment analysis, and breast cancer classification.
+---
+
+## 🎓 Education & Certifications
+
+- Integrated BE–ME in Computer Science & Engineering - Chitkara University
+- Masters in Data Science – SkillCircle
+- Automation Testing Certification – ThinkNext Technologies(ISTQB-affiliated institute)
 
 ---
 
 ## 🎯 Current Focus
 
-- Applying Data Analytics and Machine Learning concepts through practical projects.
-- Strengthening problem-solving and model evaluation skills.
-- Building a project portfolio that demonstrates my technical capabilities.
-- Exploring opportunities in Data Analytics and entry-level Data Science.
+- Strengthening Manual Testing and Software Quality Assurance skills.
+- Improving Selenium automation using Java.
+- Practising SQL and database testing.
+- Developing practical API testing knowledge.
+- Applying testing methodologies to real-world applications.
 
 ---
 
-## 💼 Professional Background
+## 💡 Professional Interests
 
-My previous experience in Quality Assurance helped me develop a structured approach to problem-solving, validation, attention to detail, and analytical thinking. I now apply these transferable skills to data analysis and machine learning projects.
+- Software Quality Assurance
+- Manual and Automation Testing
+- API and Database Testing
+- Data Analytics
+- Business Intelligence
+- Machine Learning
 
 ---
 
-*Learning continuously. Building projects. Turning data into insights.* 🚀
+**Committed to software quality, continuous learning, and building reliable applications.** 🚀
